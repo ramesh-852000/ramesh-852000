@@ -1,59 +1,76 @@
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.png" width="75" />
-    <img src="https://github.com/hhpr98/hhpr98/blob/main/gif/welcometext.gif" alt="welcome" width="500"/>
-    <img src="https://user-images.githubusercontent.com/74038190/213844263-a8897a51-32f4-4b3b-b5c2-e1528b89f6f3.png" width="75" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,55:6b1d57,100:fe428e&height=180&section=header&text=Ramesh%20R&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20ERP%20%26%20Logistics%20Systems&descAlignY=58&descSize=16" alt="Ramesh R banner" width="100%"/>
 </p>
 
-# 💫 Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" alt="hi" width="30">, I'm Ramesh R <img src="https://raw.githubusercontent.com/tonynguyenit18/tonynguyenit18/main/static/happy-face.gif" alt="happyface" width="30">
+<p align="center">
+  <a href="https://github.com/ramesh-852000">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FE428E&center=true&vCenter=true&width=680&lines=Full-Stack+Developer+%7C+Java+%7C+Python+%7C+React+%7C+SQL;Building+Enterprise+ERP+%26+Logistics+Systems;Learning+Cloud+Computing%2C+DevOps+%26+Microservices" alt="Typing SVG"/>
+  </a>
+</p>
 
-**Full-Stack Developer | Java | Python | React | Struts2 | SQL**
-
-📍 Chennai, Tamil Nadu, India  
-✉️ **rram38177@gmail.com**  
-🔗 [GitHub Profile](https://github.com/ramesh-852000)
-
-<p align="left">
-    <img src="https://komarev.com/ghpvc/?username=ramesh-852000" alt="profile views">
-    <img src='https://c.tenor.com/--AQwe1rA8EAAAAi/batman-pixel-art.gif' alt="batman" width="30">
+<p align="center">
+  <a href="mailto:rram38177@gmail.com">
+    <img src="https://img.shields.io/badge/Email-rram38177%40gmail.com-FE428E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/ramesh-852000">
+    <img src="https://img.shields.io/badge/GitHub-ramesh--852000-141321?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <img src="https://img.shields.io/badge/Chennai%2C%20India-141321?style=for-the-badge&logo=googlemaps&logoColor=A9FEF7" alt="Location"/>
+  <img src="https://komarev.com/ghpvc/?username=ramesh-852000&style=for-the-badge&color=fe428e" alt="Profile Views"/>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🔭 **I’m currently working on:** Full Stack Web Development, ERP & Logistics Applications
-- 🌱 **I’m currently learning:** Cloud, DevOps, React, and Microservices
-- 👯 **I’m looking to collaborate on:** Enterprise Solutions, Web Applications, and Open Source Projects
+<img align="right" width="280" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="coding animation"/>
+
+- 🔭 **I’m currently working on:** Full-Stack Web Development, ERP & Logistics Applications
+- 🌱 **I’m currently learning:** Cloud Computing, DevOps, React, and Microservices
+- 👯 **I’m looking to collaborate on:** Enterprise Solutions, Web Applications, and Open-Source Projects
 - 🤔 **I’m looking for help with:** Optimizing Large-Scale ERP & Logistics Systems
 - 💬 **Ask me about:** Java, Python, React, SQL, Struts2, and System Design
 - 😄 **Pronouns:** He/Him
-- ⚡ **Fun fact:** I enjoy building both professional ERP systems and fun creative projects 🚀
+- ⚡ **Fun fact:** I enjoy building both professional ERP systems and fun, creative projects. 🚀
 
-<p align="center">
-    <img src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="typing1" style="height: 170px;width: 250px;">
-    <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/0db32290-c193-4b32-95dc-413ce9e446a5" style="height: 170px;width: 250px;">
-    <img src="https://media.giphy.com/media/Ah3zHH7hvsSB2/giphy.gif" alt="typing2" style="height: 170px;width: 250px;">
-</p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=ramesh-852000&theme=radical&margin-w=5" alt="trophies">
-</p>
+<br clear="right"/>
 
 ---
 
 ## 💻 Tech Stack
 
 <p align="center">
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
-    <img src="https://img.shields.io/badge/Struts2-blue?style=for-the-badge&logo=apache&logoColor=white">
-    <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white">
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Struts2-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Struts2"/>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" alt="SQL Server"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+| :--- | :--- | :--- |
+| [**gstin-validator-app**](https://github.com/ramesh-852000/gstin-validator-app) | Web-based tool to validate Indian GSTIN numbers using the official GSTN API | JavaScript, HTML, CSS |
+| [**document-parser-ai**](https://github.com/ramesh-852000/document-parser-ai) | Python scripts to parse and structure data from PDFs and documents | Python |
+| [**sea-water-effect-three-js**](https://github.com/ramesh-852000/sea-water-effect-three-js) | Realistic 3D sea water effect built with Three.js and WebGL | Three.js, WebGL, JS |
+| [**personal-finance-tracker**](https://github.com/ramesh-852000/personal-finance-tracker) | Personal finance tracker to manage expenses and transactions | JavaScript, HTML, CSS |
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=ramesh-852000&theme=radical&margin-w=5" alt="GitHub Trophies"/>
 </p>
 
 ---
@@ -61,13 +78,15 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramesh-852000&theme=radical" alt="profile details" height="170">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ramesh-852000&theme=radical&utcOffset=8" alt="productive time" height="170">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ramesh-852000&theme=radical" alt="repos per language" height="170">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ramesh-852000&theme=radical" alt="commit per language" height="170">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramesh-852000&theme=radical" alt="stats" height="170">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramesh-852000&theme=radical&hide_border=true&card_width=400" alt="streak" height="170">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramesh-852000&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="most used language" height="170">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ramesh-852000&theme=radical" alt="Profile Details" height="180"/>
+</p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ramesh-852000&theme=radical" alt="Stats" height="175"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ramesh-852000&theme=radical&utcOffset=5.5" alt="Productive Time" height="175"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ramesh-852000&theme=radical&hide_border=true&card_width=400" alt="GitHub Streak" height="175"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ramesh-852000&theme=radical&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Most Used Languages" height="175"/>
 </p>
 
 ---
@@ -75,14 +94,17 @@
 ## ✍️ Random Dev Quote
 
 <p align="center">
-    <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="random dev quote" height="170">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" height="150"/>
 </p>
 
 ---
 
-## 🎮 Fun Zone
+## 🐍 Contribution Activity
 
 <p align="center">
-    <img src="https://profile-readme-generator.com/assets/snake.svg" alt="snake animation" height="170">
-    <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4ff07986208593.5d9a654e92f36.gif" alt="chrome dino" height="170">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake Animation" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,55:6b1d57,100:fe428e&height=100&section=footer" alt="Footer wave" width="100%"/>
 </p>
