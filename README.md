@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,55:6b1d57,100:fe428e&height=180&section=header&text=Ramesh%20R&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20ERP%20%26%20Logistics%20Systems&descAlignY=58&descSize=16" alt="Ramesh R banner" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141321,55:6b1d57,100:fe428e&height=180&section=header&text=Ramesh%20R&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20ERP%20and%20Logistics%20Systems&descAlignY=58&descSize=16" alt="Ramesh R banner" width="100%"/>
 </p>
 
 <p align="center">
@@ -26,14 +26,23 @@
 <img align="right" width="280" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="coding animation"/>
 
 - 🔭 **I’m currently working on:** Full-Stack Web Development, ERP & Logistics Applications
-- 🌱 **I’m currently learning:** Cloud Computing, DevOps, React, and Microservices
-- 👯 **I’m looking to collaborate on:** Enterprise Solutions, Web Applications, and Open-Source Projects
-- 🤔 **I’m looking for help with:** Optimizing Large-Scale ERP & Logistics Systems
+- 🌱 **I’m currently learning:** Cloud Computing, DevOps, and Microservices
+- 👯 **I’m looking to collaborate on:** Enterprise Web Apps, Developer Tools, and Open-Source Projects
+- 🤔 **I’m looking for help with:** Scaling & Optimizing Large-Scale Enterprise Systems
 - 💬 **Ask me about:** Java, Python, React, SQL, Struts2, and System Design
 - 😄 **Pronouns:** He/Him
-- ⚡ **Fun fact:** I enjoy building both professional ERP systems and fun, creative projects. 🚀
+- ⚡ **Fun fact:** I enjoy turning complex ERP workflows into clean software—and experimenting with 3D WebGL & creative web apps on the side. 🚀
 
 <br clear="right"/>
+
+---
+
+## 🎯 Core Focus
+
+- **Backend & Enterprise Web:** Java, Struts2, Python, and full-stack application workflows
+- **Databases:** SQL Server & MySQL data modeling and query optimization
+- **Frontend & UI:** React, modern JavaScript, responsive HTML5/CSS3, and Three.js / WebGL
+- **Domain:** End-to-end ERP & Logistics software systems
 
 ---
 
@@ -60,10 +69,10 @@
 
 | Project | Description | Tech |
 | :--- | :--- | :--- |
-| [**gstin-validator-app**](https://github.com/ramesh-852000/gstin-validator-app) | Web-based tool to validate Indian GSTIN numbers using the official GSTN API | JavaScript, HTML, CSS |
-| [**document-parser-ai**](https://github.com/ramesh-852000/document-parser-ai) | Python scripts to parse and structure data from PDFs and documents | Python |
-| [**sea-water-effect-three-js**](https://github.com/ramesh-852000/sea-water-effect-three-js) | Realistic 3D sea water effect built with Three.js and WebGL | Three.js, WebGL, JS |
-| [**personal-finance-tracker**](https://github.com/ramesh-852000/personal-finance-tracker) | Personal finance tracker to manage expenses and transactions | JavaScript, HTML, CSS |
+| [**gstin-validator-app**](https://github.com/ramesh-852000/gstin-validator-app) | Validates Indian GSTIN numbers via the official GSTN API and displays taxpayer details & jurisdiction | JavaScript, HTML, CSS |
+| [**document-parser-ai**](https://github.com/ramesh-852000/document-parser-ai) | Python scripts to parse and structure data from PDFs and documents using AI APIs | Python |
+| [**sea-water-effect-three-js**](https://github.com/ramesh-852000/sea-water-effect-three-js) | Interactive 3D sea water effect built with Three.js and WebGL | Three.js, WebGL, JS |
+| [**personal-finance-tracker**](https://github.com/ramesh-852000/personal-finance-tracker) | Personal finance tracker to manage expenses, track income, and visualize data with charts | JavaScript, HTML, CSS |
 
 ---
 
